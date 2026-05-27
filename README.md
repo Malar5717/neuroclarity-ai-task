@@ -12,7 +12,7 @@
 - MAD (Median Absolute Deviation) measures the typical variation from the median and is more robust to extreme outliers than mean/std-based methods.
 
 ## Noise Handling
--Instead of smoothing the image directly, small disconnected blobs are filtered after thresholding. This preserves sharp boundaries while still removing tiny noisy detections
+- Instead of smoothing the image directly, small disconnected blobs are filtered after thresholding. This preserves sharp boundaries while still removing tiny noisy detections
 
 ## Error Handling
 - When both mirrored pixels are completely black, the denominator becomes zero, so asymmetry is computed only for valid non-zero regions to avoid division-by-zero errors.
